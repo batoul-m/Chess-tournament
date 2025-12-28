@@ -7,6 +7,6 @@ class Tournament(Base):
 
     id = Column(Integer, primary_key=True)
     club_id = Column(Integer, ForeignKey("clubs.id"), nullable=False)
-    name = Column(String, nullable=False)
+    name = Column(String(255), nullable=False)
     year = Column(Integer, nullable=False)
     start_date = Column(DateTime, default=datetime.utcnow)
